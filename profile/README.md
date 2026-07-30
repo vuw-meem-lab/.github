@@ -1,20 +1,24 @@
-## Hi there 👋
+## Tēnā koe from the MEEM Lab 🌊🐟🪸
 
-<!--
+**Marine Ecology and Ecosystem Modelling Lab**
+[School of Biological Sciences](https://www.wgtn.ac.nz/sbs) · [Te Herenga Waka — Victoria University of Wellington](https://www.wgtn.ac.nz/sbs/research/marine-biology-research)
 
-**Here are some ideas to get you started:**
+We're a team of mathematically minded ecologists — the self-appointed **MEEM Team** — dedicated to understanding and quantifying the impacts of environmental and human-induced change on marine ecosystems. We're based at the [Coastal Ecology Lab (VUCEL)](https://www.wgtn.ac.nz/sbs/research-centres-institutes/vucel) on the south coast of Wellington, New Zealand.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
-
-## Who We Are
-
-The Marine Ecology and Ecosystem Modelling (MEEM) Lab is part of the [School of Biological Sciences](https://www.wgtn.ac.nz/sbs) at [Victoria University of Wellington](https://www.wgtn.ac.nz/sbs/research/marine-biology-research) in Wellington, New Zealand. We are a team of mathematically minded ecologists dedicated to understanding and quantifying the impacts of environmental and human-induced change on marine ecosystems. We are based at [Coastal Ecology Lab (VUCEL)](https://www.wgtn.ac.nz/sbs/research-centres-institutes/vucel) on the south coast of Wellington.
+Led by [Dr. Alice Rogers](https://www.wgtn.ac.nz/sbs/research/marine-biology-research).
 
 ## What We Do
 
-Our research spans deep-sea, shallow-water, and coastal communities, with a particular focus on how climate change and human activities affect fish populations and fisheries. Combining field data collection with advanced ecosystem modelling, we investigate how habitat change and degradation influence both tropical and temperate fish communities—from coral reefs to kelp forests. Our goal is to promote long-term sustainability by providing robust scientific tools and insights for ecosystem and fisheries managers, supporting the conservation and responsible management of marine resources.
+Our research spans deep-sea, shallow-water, and coastal communities, with a particular focus on how climate change and human activities affect fish populations and fisheries. We combine field data collection with advanced ecosystem modelling to investigate how habitat change and degradation influence both tropical and temperate fish communities — from coral reefs to kelp forests.
+
+Our goal is to promote long-term sustainability by providing robust scientific tools and insights for ecosystem and fisheries managers, supporting the conservation and responsible management of marine resources.
+
+## Repositories
+
+- **[vuw-meem-lab.github.io](https://github.com/vuw-meem-lab/vuw-meem-lab.github.io)** — source for our [lab website](https://vuw-meem-lab.github.io/)
+
+More code and tools from our research will be shared here as projects are published — check back soon.
+
+## Get in Touch
+
+Visit us at [vuw-meem-lab.github.io](https://vuw-meem-lab.github.io/) or learn more about our work at [VUCEL](https://www.wgtn.ac.nz/sbs/research-centres-institutes/vucel).
