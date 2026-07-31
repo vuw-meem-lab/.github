@@ -1,4 +1,4 @@
-## Tēnā koe from the MEEM Lab 🌊🐟🪸
+## Tēnā koe from the MEEM Team 🌊🐟🪸
 
 **Marine Ecology and Ecosystem Modelling Lab**
 [School of Biological Sciences](https://www.wgtn.ac.nz/sbs) · [Te Herenga Waka — Victoria University of Wellington](https://www.wgtn.ac.nz/sbs/research/marine-biology-research)
